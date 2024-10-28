@@ -1,8 +1,11 @@
 ### Exemplo 1
 
-`VAR_J = 2;`
+`
+VAR_J = 2;
 
-`C1;`
+C1;
+
+`
 `FORK ROT_C3;`
 `C2;`
 `JOIN VAR_J, ROT_C4, QUIT;`
