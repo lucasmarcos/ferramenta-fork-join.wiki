@@ -1,61 +1,60 @@
 ### Exemplo 1
 
-VAR_J = 2;
+  VAR_J = 2;
 
-C1;
-FORK ROT_C3;
-C2;
-JOIN VAR_J, ROT_C4, QUIT;
-
-ROT_C3:
-  C3;
+  C1;
+  FORK ROT_C3;
+  C2;
   JOIN VAR_J, ROT_C4, QUIT;
 
-ROT_C4:
-  C4;
+  ROT_C3:
+    C3;
+    JOIN VAR_J, ROT_C4, QUIT;
 
-VAR_C5=2;
-VAR_C6=2;
+  ROT_C4:
+    C4;
 
 ### Exemplo 2
 
-C1;
-FORK ROT_C3;
-FORK ROT_C4;
-C2;
-JOIN VAR_C5, ROT_C5, QUIT;
+  VAR_C5=2;
+  VAR_C6=2;
 
-ROT_C3: C3;
+  C1;
+  FORK ROT_C3;
+  FORK ROT_C4;
+  C2;
   JOIN VAR_C5, ROT_C5, QUIT;
 
-ROT_C4: C4;
-  JOIN VAR_C6, ROT_C6, QUIT;
+  ROT_C3: C3;
+    JOIN VAR_C5, ROT_C5, QUIT;
 
-ROT_C5: C5;
-  JOIN VAR_C6, ROT_C6, QUIT;
+  ROT_C4: C4;
+    JOIN VAR_C6, ROT_C6, QUIT;
 
-ROT_C6: C6;
-  QUIT;
+  ROT_C5: C5;
+    JOIN VAR_C6, ROT_C6, QUIT;
+
+  ROT_C6: C6;
+    QUIT;
 
 ### Exemplo 3
 
-VAR_D=2;
-VAR_E=2;
+  VAR_D=2;
+  VAR_E=2;
 
-A;
-FORK ROT_C;
-B;
-FORK ROT_E';
-JOIN VAR_D, ROT_D, QUIT;
-
-ROT_C: C;
+  A;
+  FORK ROT_C;
+  B;
+  FORK ROT_E';
   JOIN VAR_D, ROT_D, QUIT;
 
-ROT_D: D;
-  JOIN VAR_E , ROT_E , QUIT ;
+  ROT_C: C;
+    JOIN VAR_D, ROT_D, QUIT;
 
-ROT_E': JOIN VAR_E, ROT_E, QUIT;
+  ROT_D: D;
+    JOIN VAR_E , ROT_E , QUIT ;
 
-ROT_E: E;
-  QUIT;
+  ROT_E': JOIN VAR_E, ROT_E, QUIT;
 
+  ROT_E: E;
+    QUIT;
