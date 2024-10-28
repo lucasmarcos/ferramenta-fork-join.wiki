@@ -1,5 +1,7 @@
 ### Exemplo 1
 
+#### Código
+
     VAR_J = 2;
 
     C1;
@@ -13,6 +15,10 @@
 
     ROT_C4:
       C4;
+
+#### Gráfo
+
+![Screenshot 2024-10-28 at 17-52-12 forkjoin](https://github.com/user-attachments/assets/31a5b0bf-53b2-4714-80c4-9a808e564296)
 
 ### Exemplo 2
 
