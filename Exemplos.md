@@ -1,7 +1,7 @@
 Aqui são apresentados exemplos extraídos do material didático da disciplina de Programação Concorrente e Distribuída.
 Estes exemplos têm como objetivo ilustrar as funcionalidades da ferramenta.
 
-## Exemplo 1
+## Exemplo 3.2, página 55
 
 ### Código
 
@@ -23,7 +23,7 @@ Estes exemplos têm como objetivo ilustrar as funcionalidades da ferramenta.
 
 ![Screenshot 2024-10-28 at 17-52-12 forkjoin](https://github.com/user-attachments/assets/31a5b0bf-53b2-4714-80c4-9a808e564296)
 
-## Exemplo 2
+## Exemplo 3.3, página 56
 
 ### Código
 
@@ -52,7 +52,7 @@ Estes exemplos têm como objetivo ilustrar as funcionalidades da ferramenta.
 
 ![Screenshot 2024-10-31 at 16-00-01 forkjoin](https://github.com/user-attachments/assets/9e450b62-5736-45c3-a8b6-71eb99e39977)
 
-## Exemplo 3
+## Exemplo 3.4, página 57
 
 ### Código
 
