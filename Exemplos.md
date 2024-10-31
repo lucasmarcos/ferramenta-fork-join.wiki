@@ -1,5 +1,5 @@
-Aqui são apresentados exemplos extraídos do material didático da disciplina de Programação Concorrente e Distribuída.
-Estes exemplos têm como objetivo ilustrar as funcionalidades da ferramenta.
+Aqui são apresentados exemplos extraídos do material didático da disciplina de Programação Concorrente e Distribuída de autoria do Prof. Dr. Rodolfo Adamshuk Silva.
+Estes exemplos têm como objetivo ilustrar a funcionalidade de geração de grafos de dependência da ferramenta.
 
 ## Exemplo 3.2, página 55
 
