@@ -47,6 +47,8 @@
 
 #### Grafo
 
+![Screenshot 2024-10-31 at 16-00-01 forkjoin](https://github.com/user-attachments/assets/9e450b62-5736-45c3-a8b6-71eb99e39977)
+
 ### Exemplo 3
 
 #### Código
@@ -72,3 +74,5 @@
       QUIT;
 
 #### Grafo
+
+![Screenshot 2024-10-31 at 16-00-13 forkjoin](https://github.com/user-attachments/assets/49a7b19e-af1b-433d-a370-be8dc7b6e95e)
