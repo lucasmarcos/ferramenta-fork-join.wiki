@@ -1,6 +1,9 @@
-### Exemplo 1
+Aqui são apresentados exemplos extraídos do material didático da disciplina de Programação Concorrente e Distribuída.
+Estes exemplos têm como objetivo ilustrar as funcionalidades da ferramenta.
 
-#### Código
+## Exemplo 1
+
+### Código
 
     VAR_J = 2;
 
@@ -16,13 +19,13 @@
     ROT_C4:
       C4;
 
-#### Grafo
+### Grafo
 
 ![Screenshot 2024-10-28 at 17-52-12 forkjoin](https://github.com/user-attachments/assets/31a5b0bf-53b2-4714-80c4-9a808e564296)
 
-### Exemplo 2
+## Exemplo 2
 
-#### Código
+### Código
 
     VAR_C5=2;
     VAR_C6=2;
@@ -45,13 +48,13 @@
     ROT_C6: C6;
       QUIT;
 
-#### Grafo
+### Grafo
 
 ![Screenshot 2024-10-31 at 16-00-01 forkjoin](https://github.com/user-attachments/assets/9e450b62-5736-45c3-a8b6-71eb99e39977)
 
-### Exemplo 3
+## Exemplo 3
 
-#### Código
+### Código
 
     VAR_D=2;
     VAR_E=2;
@@ -73,6 +76,6 @@
     ROT_E: E;
       QUIT;
 
-#### Grafo
+### Grafo
 
 ![Screenshot 2024-10-31 at 16-00-13 forkjoin](https://github.com/user-attachments/assets/49a7b19e-af1b-433d-a370-be8dc7b6e95e)
