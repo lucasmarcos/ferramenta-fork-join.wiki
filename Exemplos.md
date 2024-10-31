@@ -1,4 +1,4 @@
-Aqui são apresentados exemplos extraídos do material didático da disciplina de Programação Concorrente e Distribuída de autoria do [Prof. Dr. Rodolfo Adamshuk Silva](https://github.com/adamshuk).
+Aqui são apresentados exemplos extraídos do [material didático](https://github.com/user-attachments/files/17592877/Material_PC27S_2024.pdf) da disciplina de Programação Concorrente e Distribuída de autoria do [Prof. Dr. Rodolfo Adamshuk Silva](https://github.com/adamshuk).
 Estes exemplos têm como objetivo ilustrar a funcionalidade de geração de grafos de dependência da ferramenta.
 
 ## Exemplo 3.2, página 55
