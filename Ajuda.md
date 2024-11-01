@@ -8,7 +8,7 @@ A notação fork-join tem como característica principal a flexibilidade para cr
 
 A instrução FORK produz duas execuções concorrentes (fluxo, tarefa) num programa. O novo fluxo é identificado por meio de um rótulo. A sintaxe dessa instrução é:
 
-    FORK <rótulo>
+    FORK <rótulo>;
 
 Por exemplo, FORK ROT_X faz a criação de um processo que irá executar o procedimento que possui como nome o rótulo ROT_X.
 
