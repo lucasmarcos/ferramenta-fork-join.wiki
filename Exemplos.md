@@ -54,6 +54,12 @@ Estes exemplos têm como objetivo ilustrar a funcionalidade de geração de graf
 
 ## Exemplo 3.4, página 57
 
+Observe que em B há uma bifurcação do fluxo que vai para D e E.
+
+Porém observe que tanto D quanto E possuem outros fluxos, o que significa um JOIN.
+
+Essa situação é especificada quando temos um FORK direcionado a dois ou mais JOIN.
+
 ### Código
 
     VAR_D=2;
