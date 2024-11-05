@@ -48,4 +48,14 @@ Em seguida, o segundo passo consiste na identificação de união do fluxo de ex
 
 O terceiro passo consiste na criação das variáveis de controle do JOIN. 
 
-O quarto passo é a especificação do fluxo de execução do programa.
+
+
+Identificar no grafo onde há Fork: localizar os pontos no grafo onde ocorre a divisão do fluxo de execução, representando o início de processos paralelos.
+
+Identificar no grafo onde há Join: determinar os pontos onde ocorre a convergência do fluxo de execução, representando a junção dos processos paralelos.
+
+Criar as variáveis de controle dos Join: definir as variáveis necessárias para gerenciar a sincronização dos processos paralelos, assegurando que todos os fluxos sejam concluídos antes da junção.
+
+Especificar o fluxo principal: descrever o fluxo de execução principal do programa, incluindo o ponto de início e as ações que não fazem parte dos fluxos paralelos.
+
+Especificar cada fluxo paralelo: detalhar a execução de cada fluxo que foi iniciado no fork, incluindo as operações realizadas de forma independente até o ponto de join.
