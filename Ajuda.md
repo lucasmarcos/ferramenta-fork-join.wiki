@@ -40,8 +40,12 @@ Para finalizar um processo, utilizamos o rótulo QUIT.
 
 ## Passos para criação do programa
 
+![passos](https://github.com/user-attachments/assets/a91f75f6-c035-4610-8a86-07dd7fd79d61)
+
 Para a especificação de um programa a partir de um grafo de dependência usando a notação fork-join, o primeiro passo consiste em identificar no grafo onde há a divisão no fluxo de execução (FORK).
 
 Em seguida, o segundo passo consiste na identificação de união do fluxo de execução (JOIN).
 
-O terceiro passo consiste na criação das variáveis de controle do JOIN e, por fim, iniciar a especificação do fluxo de execução do programa.
+O terceiro passo consiste na criação das variáveis de controle do JOIN. 
+
+O quarto passo é a especificação do fluxo de execução do programa.
