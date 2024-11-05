@@ -42,20 +42,13 @@ Para finalizar um processo, utilizamos o rótulo QUIT.
 
 ![passos](https://github.com/user-attachments/assets/a91f75f6-c035-4610-8a86-07dd7fd79d61)
 
-Para a especificação de um programa a partir de um grafo de dependência usando a notação fork-join, o primeiro passo consiste em identificar no grafo onde há a divisão no fluxo de execução (FORK).
+Para a especificação de um programa a partir de um grafo de dependência usando a notação fork-join,
+o primeiro passo consiste em identificar no grafo onde há a divisão no fluxo de execução (FORK).
 
 Em seguida, o segundo passo consiste na identificação de união do fluxo de execução (JOIN).
 
 O terceiro passo consiste na criação das variáveis de controle do JOIN. 
 
+O quarto passo consiste em descrever o fluxo de execução principal do programa.
 
-
-Identificar no grafo onde há Fork: localizar os pontos no grafo onde ocorre a divisão do fluxo de execução, representando o início de processos paralelos.
-
-Identificar no grafo onde há Join: determinar os pontos onde ocorre a convergência do fluxo de execução, representando a junção dos processos paralelos.
-
-Criar as variáveis de controle dos Join: definir as variáveis necessárias para gerenciar a sincronização dos processos paralelos, assegurando que todos os fluxos sejam concluídos antes da junção.
-
-Especificar o fluxo principal: descrever o fluxo de execução principal do programa, incluindo o ponto de início e as ações que não fazem parte dos fluxos paralelos.
-
-Especificar cada fluxo paralelo: detalhar a execução de cada fluxo que foi iniciado no fork, incluindo as operações realizadas de forma independente até o ponto de join.
+E por fim, o quinto passo consiste em especificar cada fluxo paralelo.
